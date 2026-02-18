@@ -1,5 +1,5 @@
 """
-sybtax->np.insert(arr,indexd,value,axis)
+syntax->np.insert(arr,indexd,value,axis)
 arr-originalarray
 index-kisindex par
 vlaue-kya 
